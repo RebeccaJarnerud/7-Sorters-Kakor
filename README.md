@@ -7,7 +7,6 @@ En enkel receptwebbplats med sju klassiska svenska kakrecept.
 - `style.css` – sidans separata stilmall.
   
 ### Bild Filer
-- `cookie-pattern-background.png`
 - `cookie-photo.jpg`
 - `drommar-photo.jpg`
 - `finska-pinnar-photo.jpg`
