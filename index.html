@@ -1,15 +1,20 @@
 <!doctype html>
 <html lang="sv">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-     content="Sju klassiska svenska kakrecept med ingredienser och tydliga steg-för-steg-instruktioner.">
+        content="Sju klassiska svenska kakrecept med ingredienser och tydliga steg-för-steg-instruktioner.">
     <title>Sju sorters kakor</title>
+    <!-- Extern stilmall: all sidans visuella utformning finns i style.css. -->
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+    <!-- Yttre behållare som håller ihop sidans innehåll och ger plats åt menyn. -->
     <div class="recipe-card">
+        <!-- Sidhuvud med en utfällbar navigeringsmeny till de sju recepten. -->
         <header class="site-header">
             <details class="menu" id="recipe-menu">
                 <summary aria-label="Visa eller dölj recepten">
@@ -38,7 +43,9 @@
                 </nav>
             </details>
         </header>
+        <!-- Huvudinnehåll: först en introduktion, därefter sidans recept. -->
         <main>
+            <!-- Introduktion till traditionen och en inledande bild. -->
             <section aria-labelledby="page-title">
                 <h1 id="page-title">Sju sorters kakor</h1>
                 <p>
@@ -53,23 +60,25 @@
                     1800-talet.
                 </p>
                 <!--  //Bild  från pexels -->
-                  <figure class="cookie-photo-frame">
-                    <img src="cookie-photo.jpg" alt="Ett fat med nybakade småkakor" width="400" height="300"
+                <figure class="cookie-photo-frame">
+                    <img src="assets/cookie-photo.jpg" alt="Ett fat med nybakade småkakor" width="400" height="300"
                         decoding="async">
                 </figure>
                 <p>
                     På den här sidan finns recept på sju småkakor att prova på!
                 </p>
             </section>
+            <!-- Samlad sektion med de sju recepten. Varje article är ett eget receptkort. -->
             <section aria-label="Sju kakrecept">
+                <!-- Varje receptartikel innehåller beskrivning, bild, ingredienser och instruktioner. -->
                 <article class="recipe" id="drommar" aria-labelledby="drommar-title">
                     <h2 id="drommar-title">Drömmar</h2>
                     <p>Drömmar är mycket spröda småkakor med mild vaniljsmak som är lätta att baka. Hjorthornssalt gör
                         att
                         kakorna får sin karakteristiskt porösa och ljuvligt frasiga konsistens.</p>
                     <!--  //Bild  från pexels -->
-                        <figure class="recipe-photo-frame">
-                        <img src="drommar-photo.jpg" alt="Drömmar, spröda småkakor med vaniljsmak" width="300"
+                    <figure class="recipe-photo-frame">
+                        <img src="assets/drommar-photo.jpg" alt="Drömmar, spröda småkakor med vaniljsmak" width="300"
                             height="300" loading="lazy" decoding="async">
                     </figure>
                     <h3>Ingredienser (ca 40–45 st)</h3>
@@ -93,15 +102,15 @@
                     </ol>
                     <a href="#recipe-menu">Tillbaka till menyn</a>
                 </article>
-               <!-- //AI-genererad bild--> 
+                <!-- //AI-genererad bild-->
                 <article class="recipe" id="finska-pinnar" aria-labelledby="finska-pinnar-title">
                     <h2 id="finska-pinnar-title">Finska Pinnar</h2>
                     <!-- //Texterna är en kombination av recept hittade på Ica.se, wikipedia, via chatGPT och egen redigering/ -->
                     <p>Finska pinnar är spröda mördegskakor med mandel och pärlsocker på toppen. Trots namnet är de en
                         välkänd klassiker på svenska kakfat.</p>
                     <figure class="recipe-photo-frame">
-                        <img src="finska-pinnar-photo.jpg" alt="Finska pinnar med mandel och pärlsocker" width="300"
-                            height="300" loading="lazy" decoding="async">
+                        <img src="assets/finska-pinnar-photo.jpg" alt="Finska pinnar med mandel och pärlsocker"
+                            width="300" height="300" loading="lazy" decoding="async">
                     </figure>
                     <div class="recipe-ingredients">
                         <div>
@@ -121,8 +130,8 @@
                             </ul>
                         </div>
                         <!--  //Bild  från pexels -->
-                        <img src="finska-pinnar-ingredients.jpg" alt="Skål med sötmandel" width="120" height="120"
-                            loading="lazy" decoding="async">
+                        <img src="assets/finska-pinnar-ingredients.jpg" alt="Skål med sötmandel" width="120"
+                            height="120" loading="lazy" decoding="async">
                     </div>
                     <h3>Gör så här</h3>
                     <ol>
@@ -146,10 +155,10 @@
                     <p>Hallongrottor är mördegskakor med en liten grop fylld med ljuvlig hallonsylt. De är både enkla
                         att
                         baka och uppskattade på kakfatet.</p>
-                   <!-- //AI-genererad bild-->
+                    <!-- //AI-genererad bild-->
                     <figure class="recipe-photo-frame">
-                        <img src="hallongrottor-photo.jpg" alt="Hallongrottor med hallonsylt" width="300" height="300"
-                            loading="lazy" decoding="async">  
+                        <img src="assets/hallongrottor-photo.jpg" alt="Hallongrottor med hallonsylt" width="300"
+                            height="300" loading="lazy" decoding="async">
                     </figure>
                     <h3>Ingredienser (ca 20–24 st)</h3>
                     <ul>
@@ -179,8 +188,8 @@
                     <p>Kolasnittar är avlånga, lite sega småkakor med smak av sirap och vanilj. De skärs i sneda bitar
                         direkt när de kommer ut ur ugnen.</p>
                     <!-- //AI-genererad bild-->
-                     <figure class="recipe-photo-frame">
-                        <img src="kolasnittar-photo.jpg" alt="Kolasnittar serverade på ett kakfat" width="300"
+                    <figure class="recipe-photo-frame">
+                        <img src="assets/kolasnittar-photo.jpg" alt="Kolasnittar serverade på ett kakfat" width="300"
                             height="300" loading="lazy" decoding="async">
                     </figure>
                     <h3>Ingredienser (ca 30 st)</h3>
@@ -215,8 +224,8 @@
                         Kakorna blir spröda och ser mycket läckra ut på kakfatet. De imponerar med sitt utseende men är
                         väldigt enkla att baka.</p>
                     <!-- //AI-genererad bild-->
-                     <figure class="recipe-photo-frame">
-                        <img src="schackrutor-photo.jpg" alt="Schackrutor med ljus och mörk deg" width="300"
+                    <figure class="recipe-photo-frame">
+                        <img src="assets/schackrutor-photo.jpg" alt="Schackrutor med ljus och mörk deg" width="300"
                             height="300" loading="lazy" decoding="async">
                     </figure>
                     <div class="recipe-ingredients">
@@ -237,8 +246,8 @@
                             </ul>
                         </div>
                         <!--  //Bild  från pexels -->
-                        <img src="schackrutor-ingredients.jpg" alt="Ljus och mörk deg till schackrutor" width="120"
-                            height="120" loading="lazy" decoding="async">
+                        <img src="assets/schackrutor-ingredients.jpg" alt="Ljus och mörk deg till schackrutor"
+                            width="120" height="120" loading="lazy" decoding="async">
                     </div>
                     <h3>Gör så här</h3>
                     <ol>
@@ -266,9 +275,9 @@
                         penslas
                         de med mjölk eller vatten och garneras med pärlsocker.</p>
                     <!-- //AI-genererad bild-->
-                     <figure class="recipe-photo-frame">
-                        <img src="sockerkringlor-photo.jpg" alt="Frasiga sockerkringlor med pärlsocker" width="300"
-                            height="300" loading="lazy" decoding="async">
+                    <figure class="recipe-photo-frame">
+                        <img src="assets/sockerkringlor-photo.jpg" alt="Frasiga sockerkringlor med pärlsocker"
+                            width="300" height="300" loading="lazy" decoding="async">
                     </figure>
                     <h3>Ingredienser (ca 20 st)</h3>
                     <ul>
@@ -302,10 +311,10 @@
                     <!-- //Texterna är en kombination av recept hittade på Ica.se, wikipedia, via chatGPT och egen redigering/ -->
                     <p>Kokostoppar är saftiga småkakor med riven kokos. De kan smaksättas med lime och toppas med mörk
                         choklad.</p>
-                <!-- //AI-genererad bild--> 
-                 <figure class="recipe-photo-frame">
-                        <img src="kokostoppar-photo.jpg" alt="Kokostoppar med riven kokos" width="300" height="300"
-                            loading="lazy" decoding="async">
+                    <!-- //AI-genererad bild-->
+                    <figure class="recipe-photo-frame">
+                        <img src="assets/kokostoppar-photo.jpg" alt="Kokostoppar med riven kokos" width="300"
+                            height="300" loading="lazy" decoding="async">
                     </figure>
                     <h3>Ingredienser (ca 25 st)</h3>
                     <ul>
